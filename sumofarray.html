@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Sum of Array</h2>
+
+<input id="arrayInput">
+<button onclick="sum()">Calculate</button>
+
+<p id="result"></p>
+
+<script>
+function sum() {
+    var input = document.getElementById("arrayInput").value;
+    var arr = input.split(",");
+
+    var total = 0;
+
+    for (var i = 0; i < arr.length; i++) {
+        total = total + Number(arr[i]);
+    }
+
+    document.getElementById("result").innerHTML = total;
+}
+</script>
+
+</body>
+</html>

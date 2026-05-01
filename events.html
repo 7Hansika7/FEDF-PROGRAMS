@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Events Program</title>
+</head>
+
+<body onload="msg1()">
+
+<h2>Events Example</h2>
+
+<input type="text" onfocus="msg2(this)" placeholder="Click here">
+<br><br>
+
+<button onclick="msg3()">Click Me</button>
+<br><br>
+
+<p onclick="msg4()">Mouse Event</p>
+
+<script>
+
+function msg1()
+{
+    alert("Page Loaded");
+}
+
+function msg2(x)
+{
+    alert("Textbox Focused");
+    x.onfocus = null;
+}
+
+function msg3()
+{
+    alert("Button Clicked");
+}
+
+function msg4()
+{
+    alert("Mouse Clicked");
+}
+
+</script>
+
+</body>
+</html>

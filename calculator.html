@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Calculator</h2>
+
+<input id="display" readonly>
+<br><br>
+
+<button onclick="add('1')">1</button>
+<button onclick="add('2')">2</button>
+<button onclick="add('3')">3</button>
+<button onclick="add('+')">+</button>
+<br>
+
+<button onclick="add('4')">4</button>
+<button onclick="add('5')">5</button>
+<button onclick="add('6')">6</button>
+<button onclick="add('-')">-</button>
+<br>
+
+<button onclick="add('7')">7</button>
+<button onclick="add('8')">8</button>
+<button onclick="add('9')">9</button>
+<button onclick="add('*')">*</button>
+<br>
+
+<button onclick="add('0')">0</button>
+<button onclick="add('/')">/</button>
+<button onclick="result()">=</button>
+<button onclick="clearDisplay()">C</button>
+
+<script>
+var d = document.getElementById("display");
+
+function add(x) {
+    d.value = d.value + x;
+}
+
+function result() {
+    d.value = eval(d.value);
+}
+
+function clearDisplay() {
+    d.value = "";
+}
+</script>
+
+</body>
+</html>

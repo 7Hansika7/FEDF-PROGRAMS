@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Salary Check</title>
+</head>
+<body>
+
+<h2>Employees Salary Greater Than 50000</h2>
+
+Enter Employee Names (comma separated):<br>
+<input type="text" id="names"><br><br>
+
+Enter Salaries (comma separated):<br>
+<input type="text" id="salaries"><br><br>
+
+<button onclick="showEmployees()">Check</button>
+
+<p id="result"></p>
+
+<script>
+function showEmployees()
+{
+    let names = document.getElementById("names").value.split(",");
+    let salaries = document.getElementById("salaries").value.split(",");
+    
+    let output = "";
+
+    for(let i = 0; i < names.length; i++)
+    {
+        if(Number(salaries[i]) > 50000)
+        {
+            output += names[i] + "<br>";
+        }
+    }
+
+    document.getElementById("result").innerHTML = output;
+}
+</script>
+
+</body>
+</html>

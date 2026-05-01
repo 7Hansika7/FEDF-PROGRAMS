@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Object Data</h2>
+
+<button onclick="show()">Show</button>
+
+<pre id="output"></pre>
+
+<script>
+function show() {
+    var student = {
+        name: "Hansika",
+        age: 20,
+        course: "CSE"
+    };
+
+    document.getElementById("output").innerHTML =
+        "name: " + student.name + "\n" +
+        "age: " + student.age + "\n" +
+        "course: " + student.course;
+}
+</script>
+
+</body>
+</html>
