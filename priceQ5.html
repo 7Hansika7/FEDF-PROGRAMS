@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>
+Item1: 100<br>
+Item2: 200<br>
+Item3: 300
+</p>
+
+<button onclick="calculateTotal()">Calculate Total Price</button>
+
+<p id="q5"></p>
+
+<script>
+const calculateTotal = () => {
+    let item1 = 100;
+    let item2 = 200;
+    let item3 = 300;
+
+    let total = item1 + item2 + item3;
+
+    document.getElementById("q5").innerHTML = "Total: " + total;
+};
+</script>
+
+</body>
+</html>

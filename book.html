@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Library Book Management System</title>
+</head>
+<body>
+
+  <h1>Library Book Management System</h1>
+  <div id="bookList"></div>
+
+  <script>
+    class Book {
+      constructor(title, author, ...prices) { 
+        this.title = title;
+        this.author = author;
+        this.prices = prices;
+      }
+      getFinalPrice = () => {
+        return this.prices.reduce((total, price) => total + price, 0);
+      };
+
+      displayDetails = () => {
+        const { title, author } = this;
+        const finalPrice = this.getFinalPrice();
+        return `Title: ${title} | Author: ${author} | Final Price: Rs.${finalPrice}`;
+      };
+    }
+
+    const book1 = new Book("The Alchemist", "Paulo Coelho", 300, 50, -30);
+    const book2 = new Book("Atomic Habits", "James Clear", 400, 80, -50);
+    const book3 = new Book("Clean Code", "Robert C. Martin", 600, 100, -70);
+
+    const books = [book1, book2, book3];
+
+    let output = "";
+    books.forEach(book => {
+      output += `<p>${book.displayDetails()}</p>`;
+    });
+
+    document.getElementById("bookList").innerHTML = output;
+  </script>
+
+</body>
+</html>
+

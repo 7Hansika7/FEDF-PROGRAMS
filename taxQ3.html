@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>Enter Price:</p>
+<input type="number" id="price">
+<button onclick="calculate()">Calculate Total</button>
+
+<p id="q3"></p>
+
+<script>
+const taxRate = 10;
+
+function calculate() {
+    let price = document.getElementById("price").value;
+
+    let tax = (price * taxRate) / 100;
+    let total = Number(price) + tax;
+
+    document.getElementById("q3").innerHTML =
+        "Tax Rate: " + taxRate + "%<br>" +
+        "Total Price: " + total;
+}
+</script>
+
+</body>
+</html>

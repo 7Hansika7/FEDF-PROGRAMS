@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="q8"></p>
+
+<script>
+let person = {
+    state: "Telangana",
+    city: "Hyderabad",
+    address: {
+        pincode: 500049,
+        area: "Hafeezpet",
+        street: "Manjeera Pipeline Road"
+    }
+};
+
+let { state, city, address: { pincode, area, street } } = person;
+
+document.getElementById("q8").innerHTML =
+    "State: " + state + "<br>" +
+    "City: " + city + "<br>" +
+    "Pin Code: " + pincode + "<br>" +
+    "Area: " + area + "<br>" +
+    "Street: " + street;
+</script>
+
+</body>
+</html>

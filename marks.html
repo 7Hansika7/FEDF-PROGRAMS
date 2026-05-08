@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Result Processing System</title>
+</head>
+<body>
+ 
+  <h1>Student Result Processing System</h1>
+  <div id="resultList"></div>
+ 
+  <script>
+    class Student {
+      constructor(name, sem1Marks, sem2Marks) {
+        this.name = name;
+        this.marks = [...sem1Marks, ...sem2Marks];
+      }
+ 
+      getTotal = () => {
+        return this.marks.reduce((sum, mark) => sum + mark, 0);
+      };
+ 
+      getAverage = () => {
+        return (this.getTotal() / this.marks.length).toFixed(2);
+      };
+
+      displayResult = () => {
+        const { name, marks } = this;
+        const total = this.getTotal();
+        const average = this.getAverage();
+        return `Name: ${name} | Marks: [${marks}] | Total: ${total} | Average: ${average}`;
+      };
+    }
+ 
+    const student1 = new Student("Rahul", [85, 90, 78], [88, 92, 80]);
+    const student2 = new Student("Priya", [70, 75, 68], [80, 85, 72]);
+    const student3 = new Student("Arjun", [90, 95, 88], [92, 96, 91]);
+ 
+    const students = [student1, student2, student3];
+ 
+    let output = "";
+    students.forEach(student => {
+      output += `<p>${student.displayResult()}</p>`;
+    });
+ 
+    document.getElementById("resultList").innerHTML = output;
+  </script>
+ 
+</body>
+</html>
+ 
