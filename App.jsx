@@ -1,15 +1,11 @@
-import Welcome from "./assets/components/welcome";
-import Parent from "./assets/components/Parent";
-function App() {
+import Registration from "./components/Registration";
+import "./styles.css";
+
+export default function App() {
   return (
-    <div className="App">
-      <h1>Welcome to Component Demo</h1>
-      <Welcome name="Functional Component" />
-      <br></br>
-      <Parent name="ABC" course="React Js" />
-      <Parent name="DEF" course="FEDF" />
-      <p><i>This is react class component demo</i></p>
-    </div>
+    <>
+      <h2>Registration Form</h2>
+      <Registration />
+    </>
   );
 }
-export default App;
