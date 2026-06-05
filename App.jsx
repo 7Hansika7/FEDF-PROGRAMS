@@ -1,11 +1,9 @@
-import Registration from "./components/Registration";
+import Login from "./components/Login";
 import "./styles.css";
 
-export default function App() {
-  return (
-    <>
-      <h2>Registration Form</h2>
-      <Registration />
-    </>
-  );
-}
+export default () => (
+  <>
+    <h2>Login Page</h2>
+    <Login />
+  </>
+);
